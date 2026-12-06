@@ -171,7 +171,7 @@
       "matchDepNames": [
         "ghcr.io/bjoernpetersen/helm"
       ],
-      "replacementName": "code.bjoernpetersen.net/helm",
+      "replacementName": "code.bjoernpetersen.net/bjoernpetersen/helm",
       "replacementVersion": "v11.0.0"
     }
   ],
