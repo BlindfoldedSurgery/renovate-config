@@ -131,7 +131,7 @@
         "dflook/terraform-*"
       ],
       "groupName": "Terraform Actions",
-      "pinDigests": "false"
+      "pinDigests": false
     },
     {
       "matchCategories": [
@@ -144,7 +144,7 @@
       ],
       "description": "Don't pin first-party actions",
       "rangeStrategy": "replace",
-      "pinDigests": "false"
+      "pinDigests": false
     },
     {
       "matchCategories": [
@@ -156,7 +156,7 @@
         "docker/login-action"
       ],
       "description": "Don't pin digests for actions with immutable releases",
-      "pinDigests": "false"
+      "pinDigests": false
     },
     {
       "matchCategories": [
@@ -166,6 +166,13 @@
         "python"
       ],
       "rangeStrategy": "replace"
+    },
+    {
+      "matchDepNames": [
+        "ghcr.io/bjoernpetersen/helm"
+      ],
+      "replacementName": "code.bjoernpetersen.net/helm",
+      "replacementVersion": "v11.0.0"
     }
   ],
   "customManagers": [
