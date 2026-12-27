@@ -1,4 +1,4 @@
-FROM docker.io/node:26.13.1
+FROM docker.io/node:26.15.1
 
 # renovate: datasource=npm depName=renovate
 ENV RENOVATE_VERSION=45.3.3
