@@ -1,7 +1,7 @@
 FROM docker.io/node:26.15.1
 
 # renovate: datasource=npm depName=renovate
-ENV RENOVATE_VERSION=45.3.3
+ENV RENOVATE_VERSION=45.51.3
 
 RUN npm install -g "renovate@${RENOVATE_VERSION}" \
     && npm cache clean --force
